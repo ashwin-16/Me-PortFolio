@@ -74,8 +74,8 @@ export const PROFILE = {
   linkedinUrl: 'https://www.linkedin.com/in/ashwin-kumar-s-16ask/',
   githubLabel: 'github.com/ashwin-16',
   githubUrl: 'https://github.com/ashwin-16',
-  portraitUrl: './images/ashwin-photo.jpg',
-  navAvatarUrl: './images/ashwin-photo.jpg',
+  portraitUrl: './images/ashwin-photo.png',
+  navAvatarUrl: './images/ashwin-photo.png',
   avatarUrl: './images/ashwin-avatar.png',
   summary:
     'Software Engineer with 3 years of software development experience building enterprise web and mobile applications, financial platforms, and B2B business solutions. Skilled in Angular, React, TypeScript, ASP.NET Core Web API, C#, and SQL Server, with experience in REST API development and integration, database operations, authentication, role-based access control, and CI/CD deployments. Experienced in independently delivering frontend modules, supporting backend development, and resolving production issues in Agile teams. Available to join immediately.',

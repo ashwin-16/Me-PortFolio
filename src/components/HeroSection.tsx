@@ -97,11 +97,12 @@ export function HeroSection({ onOpenResumeModal }: HeroSectionProps) {
             <span className="font-mono text-[11px] text-zinc-400">v2.0 • 2026</span>
           </div>
 
-          <div className="my-4 overflow-hidden rounded-2xl bg-white pt-3 ring-1 ring-white/10">
+          <div className="relative my-4 overflow-hidden rounded-2xl bg-gradient-to-b from-zinc-800/80 via-zinc-900 to-zinc-950 pt-4 ring-1 ring-white/10">
+            <div className="pointer-events-none absolute inset-x-0 top-0 h-32 bg-radial from-indigo-500/20 to-transparent" />
             <img
               src={PROFILE.portraitUrl}
               alt="Portrait of Ashwin Kumar S"
-              className="mx-auto h-64 w-full object-contain object-bottom sm:h-72"
+              className="relative mx-auto h-64 w-full object-contain object-bottom drop-shadow-[0_10px_25px_rgba(0,0,0,0.45)] sm:h-72"
             />
           </div>
 

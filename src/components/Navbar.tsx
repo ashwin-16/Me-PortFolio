@@ -46,7 +46,7 @@ export function Navbar({ darkMode, onToggleDark, onOpenResumeModal }: NavbarProp
           <img
             src={PROFILE.navAvatarUrl}
             alt={PROFILE.name}
-            className="h-9 w-9 rounded-xl bg-white object-cover object-top ring-1 ring-black/10 dark:ring-white/15 transition-transform duration-200 group-hover:scale-105"
+            className="h-9 w-9 rounded-xl bg-zinc-100 object-cover object-top ring-1 ring-black/10 dark:bg-zinc-800 dark:ring-white/15 transition-transform duration-200 group-hover:scale-105"
           />
           <div className="leading-tight">
             <span className="block font-display text-sm font-bold tracking-tight text-zinc-900 dark:text-white">
