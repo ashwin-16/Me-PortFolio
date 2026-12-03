@@ -12,13 +12,14 @@ export interface ExperienceItem {
 
 export type ProjectCategory =
   | 'All'
-  | 'Enterprise & FinTech'
+  | 'Enterprise & B2B'
   | 'Business & Travel'
   | 'Mobile'
   | 'AI & IoT';
 
 export type ProjectMockupType =
   | 'gold-loan'
+  | 'healthcare'
   | 'tourapp'
   | 'smartbiz'
   | 'hrms'
@@ -186,10 +187,11 @@ export const EXPERIENCE: ExperienceItem[] = [
     type: 'Full-Time',
     location: 'Enterprise B2B Products',
     summary:
-      'Owned end-to-end frontend modules and supported ASP.NET Core Web API & SQL Server development across B2B financial, tour, and business management platforms.',
+      'Owned end-to-end frontend modules and supported ASP.NET Core Web API & SQL Server development across B2B financial, healthcare, tour, and business management platforms.',
     bullets: [
       'Developed and maintained enterprise applications using Angular, TypeScript, ASP.NET Core Web API, C#, and SQL Server.',
       'Independently delivered frontend modules for a B2B financial/loan management platform, covering customer onboarding, loan processing, approvals, disbursement, repayment, and closure workflows.',
+      'Contributed to a comprehensive B2B healthcare management system covering customer records, hospital bookings, appointment scheduling, token generation, and staff HRMS workflows.',
       'Implemented dynamic forms and field validations, integrated REST APIs, and supported authentication and role-based access control.',
       'Built responsive business interfaces for inventory, purchasing, sales, delivery, and approval workflows.',
       'Worked with SQL Server queries, stored procedures, database operations, and backend API enhancements.',
@@ -246,7 +248,7 @@ export const PROJECTS: ProjectItem[] = [
     id: 'gold-loan',
     title: 'Gold Loan Management Platform',
     subtitle: 'B2B Financial Application',
-    category: 'Enterprise & FinTech',
+    category: 'Enterprise & B2B',
     scope: 'Independent Frontend Ownership • Production',
     description:
       'Independently handled frontend development for a financial application covering customer onboarding, loan processing, approvals, disbursement, repayment, and closure. Built Angular 18 and TypeScript interfaces, integrated backend APIs, and implemented configurable dynamic fields and validations driven by API/database configuration. Supported Docker and Azure Pipelines deployments.',
@@ -264,6 +266,31 @@ export const PROJECTS: ProjectItem[] = [
     mockupType: 'gold-loan',
     accentGradient: 'from-amber-500/15 via-orange-500/10 to-indigo-500/15',
     badgeColor: 'bg-amber-500/12 text-amber-700 dark:text-amber-300 border-amber-500/25',
+  },
+  {
+    id: 'healthcare',
+    title: 'Healthcare Management System',
+    subtitle: 'B2B Healthcare Operations & HRMS Platform',
+    category: 'Enterprise & B2B',
+    scope: 'B2B Healthcare • Bookings, Tokens & Staff HRMS',
+    description:
+      'Contributed to the development and maintenance of a comprehensive B2B healthcare management system covering customer management, hospital bookings, appointment scheduling, token generation, and staff HRMS modules. Developed responsive frontend interfaces, integrated REST APIs, and collaborated with development and QA teams for reliable daily operations.',
+    highlights: [
+      'Contributed to the development and maintenance of a comprehensive B2B healthcare management system covering customer management, hospital bookings, appointment scheduling, token generation, and staff HRMS modules.',
+      'Developed responsive frontend interfaces and integrated REST APIs to support healthcare business workflows and daily operations.',
+      'Implemented and maintained modules for customer records, hospital booking management, token management, and employee administration.',
+      'Worked on business workflow implementation, requirement understanding, application enhancements, and issue resolution.',
+      'Supported application testing, bug fixing, and coordination with development and QA teams to ensure reliable system functionality.',
+    ],
+    metrics: [
+      { label: 'Modules', value: '5 Core Pillars' },
+      { label: 'Queue Flow', value: 'Token System' },
+      { label: 'Quality', value: 'QA & REST Sync' },
+    ],
+    tech: ['Responsive UI', 'REST APIs', 'Hospital Bookings', 'Token Generation', 'Staff HRMS', 'QA & Bug Fixing'],
+    mockupType: 'healthcare',
+    accentGradient: 'from-teal-500/15 via-emerald-500/10 to-sky-500/15',
+    badgeColor: 'bg-teal-500/12 text-teal-700 dark:text-teal-300 border-teal-500/25',
   },
   {
     id: 'tourapp-uae',
@@ -292,7 +319,7 @@ export const PROJECTS: ProjectItem[] = [
     id: 'smartbiz',
     title: 'SmartBiz',
     subtitle: 'B2B Business Management Application',
-    category: 'Enterprise & FinTech',
+    category: 'Enterprise & B2B',
     scope: 'Full-Stack ERP Workflows • Angular + .NET',
     description:
       'Developed business management features for inventory, purchasing, sales, delivery, and approval workflows using Angular 18, TypeScript, Bootstrap, ASP.NET Web API, and SQL Server.',

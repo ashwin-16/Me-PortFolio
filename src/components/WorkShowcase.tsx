@@ -9,7 +9,7 @@ interface WorkShowcaseProps {
 
 const CATEGORIES: ProjectCategory[] = [
   'All',
-  'Enterprise & FinTech',
+  'Enterprise & B2B',
   'Business & Travel',
   'Mobile',
   'AI & IoT',
@@ -35,8 +35,8 @@ export function WorkShowcase({ onSelectProject }: WorkShowcaseProps) {
             Featured Engineering Work
           </h2>
           <p className="mt-2 max-w-xl text-sm text-zinc-600 sm:text-base dark:text-zinc-400">
-            Production financial systems, B2B travel &amp; ERP platforms, mobile attendance tools, and
-            real-time AI/IoT safety systems. Click any shot for the full breakdown.
+            Production financial, healthcare, B2B travel &amp; ERP platforms, mobile attendance tools,
+            and real-time AI/IoT safety systems. Click any shot for the full breakdown.
           </p>
         </div>
 
@@ -64,13 +64,11 @@ export function WorkShowcase({ onSelectProject }: WorkShowcaseProps) {
 
       {/* Shots Grid */}
       <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {filtered.map((project, index) => (
+        {filtered.map((project) => (
           <article
             key={project.id}
             onClick={() => onSelectProject(project)}
-            className={`group flex flex-col justify-between overflow-hidden rounded-3xl border border-black/8 bg-white p-4 shadow-[0_8px_30px_rgba(15,17,21,0.04)] transition duration-300 hover:-translate-y-1.5 hover:shadow-[0_20px_50px_rgba(15,17,21,0.1)] cursor-pointer dark:border-white/10 dark:bg-zinc-900 dark:hover:border-white/20 ${
-              index === 0 && selectedCategory === 'All' ? 'md:col-span-2 lg:col-span-2' : ''
-            }`}
+            className="group flex flex-col justify-between overflow-hidden rounded-3xl border border-black/8 bg-white p-4 shadow-[0_8px_30px_rgba(15,17,21,0.04)] transition duration-300 hover:-translate-y-1.5 hover:shadow-[0_20px_50px_rgba(15,17,21,0.1)] cursor-pointer dark:border-white/10 dark:bg-zinc-900 dark:hover:border-white/20"
           >
             <div>
               {/* Dribbble Shot Visual Stage */}
