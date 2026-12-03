@@ -3,6 +3,7 @@ import {
   BellRing,
   CheckCircle2,
   Compass,
+  HeartPulse,
   Layers,
   MapPin,
   ShieldCheck,
@@ -64,6 +65,53 @@ export function ProjectMockup({ type }: ProjectMockupProps) {
               <div className="rounded-md border border-zinc-200 bg-white px-2 py-1.5 dark:border-white/10 dark:bg-zinc-900">
                 <div className="text-[9px] text-zinc-400">Disbursal</div>
                 <div className="text-[11px] font-semibold text-emerald-600 dark:text-emerald-400">Approved</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+
+    case 'healthcare':
+      return (
+        <div className="w-full rounded-xl border border-black/8 bg-white/95 p-3.5 shadow-sm dark:border-white/10 dark:bg-zinc-900/90">
+          <div className="flex items-center justify-between border-b border-zinc-100 pb-2 dark:border-white/8">
+            <div className="flex items-center gap-2">
+              <HeartPulse className="h-4 w-4 text-teal-600 dark:text-teal-400" />
+              <span className="font-mono text-[11px] font-semibold text-zinc-700 dark:text-zinc-200">
+                HEALTHCARE // B2B PORTAL
+              </span>
+            </div>
+            <span className="rounded-full bg-teal-500/15 px-2 py-0.5 font-mono text-[10px] font-semibold text-teal-700 dark:text-teal-300">
+              Token #A-042
+            </span>
+          </div>
+
+          <div className="mt-2.5 flex flex-wrap gap-1.5">
+            {['Customers', 'Bookings', 'Appointments', 'Tokens', 'Staff HRMS'].map((mod, idx) => (
+              <span
+                key={mod}
+                className={`rounded-md px-2 py-1 text-[10px] font-medium ${
+                  idx === 1
+                    ? 'bg-teal-600 text-white'
+                    : 'bg-zinc-100 text-zinc-600 dark:bg-white/6 dark:text-zinc-300'
+                }`}
+              >
+                {mod}
+              </span>
+            ))}
+          </div>
+
+          <div className="mt-3 grid grid-cols-2 gap-2">
+            <div className="rounded-lg bg-zinc-50 p-2 dark:bg-white/5">
+              <div className="text-[9px] text-zinc-400">Hospital Booking</div>
+              <div className="text-[11px] font-semibold text-zinc-800 dark:text-zinc-100">
+                Scheduled • API Sync
+              </div>
+            </div>
+            <div className="rounded-lg bg-zinc-50 p-2 dark:bg-white/5">
+              <div className="text-[9px] text-zinc-400">Staff HRMS</div>
+              <div className="text-[11px] font-semibold text-teal-600 dark:text-teal-400">
+                Active Roster ✓
               </div>
             </div>
           </div>

@@ -149,7 +149,15 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
                   <div className="font-semibold text-zinc-950">
                     {proj.title} | {proj.subtitle}
                   </div>
-                  <p className="mt-0.5 text-zinc-700">{proj.description}</p>
+                  {proj.id === 'healthcare' ? (
+                    <ul className="mt-1 list-disc space-y-0.5 pl-5 text-zinc-700">
+                      {proj.highlights.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="mt-0.5 text-zinc-700">{proj.description}</p>
+                  )}
                 </div>
               ))}
             </div>
