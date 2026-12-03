@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowUp } from 'lucide-react';
 import { ContactSection } from './components/ContactSection';
 import { HeroSection } from './components/HeroSection';
+import { LiquidCursor } from './components/LiquidCursor';
 import { Navbar } from './components/Navbar';
 import { ProfessionalSection } from './components/ProfessionalSection';
 import { ProjectModal } from './components/ProjectModal';
@@ -32,11 +33,24 @@ export function App() {
   }, [darkMode]);
 
   return (
-    <div className="min-h-screen bg-grid-pattern">
+    <div className="relative min-h-screen bg-grid-pattern">
+      {/* Ambient Liquid Aurora Backdrop for Glass Refraction */}
+      <div
+        aria-hidden="true"
+        className="no-print pointer-events-none fixed inset-0 -z-10 overflow-hidden"
+      >
+        <div className="animate-liquid-a absolute -top-32 -left-24 h-[34rem] w-[34rem] rounded-full bg-indigo-400/25 blur-[120px] dark:bg-indigo-600/22" />
+        <div className="animate-liquid-b absolute top-1/3 -right-28 h-[32rem] w-[32rem] rounded-full bg-sky-400/22 blur-[120px] dark:bg-cyan-500/16" />
+        <div className="animate-liquid-a absolute -bottom-32 left-1/3 h-[28rem] w-[28rem] rounded-full bg-violet-400/20 blur-[120px] dark:bg-violet-600/18" />
+      </div>
+
+      <LiquidCursor />
+
       <Navbar
         darkMode={darkMode}
         onToggleDark={() => setDarkMode((prev) => !prev)}
         onOpenResumeModal={() => setResumeOpen(true)}
+        resumeOpen={resumeOpen}
       />
 
       <main>
@@ -47,15 +61,16 @@ export function App() {
         <ContactSection />
       </main>
 
-      <footer className="no-print border-t border-black/6 bg-white/60 py-8 backdrop-blur-md dark:border-white/8 dark:bg-zinc-950/60">
-        <div className="flex w-full flex-col items-center justify-between gap-4 px-4 text-xs text-zinc-500 sm:flex-row sm:px-8 lg:px-12 dark:text-zinc-400">
+      <footer className="no-print border-t border-white/50 bg-white/45 py-8 backdrop-blur-xl dark:border-white/10 dark:bg-zinc-950/55">
+        <div className="flex w-full flex-col items-center justify-between gap-4 px-4 text-xs text-zinc-600 sm:flex-row sm:px-8 lg:px-12 dark:text-zinc-400">
           <div>
-            © {new Date().getFullYear()} <strong className="text-zinc-800 dark:text-zinc-200">{PROFILE.name}</strong> —{' '}
+            © {new Date().getFullYear()} <strong className="text-zinc-900 dark:text-zinc-200">{PROFILE.name}</strong> —{' '}
             {PROFILE.title} ({PROFILE.location})
           </div>
           <a
             href="#top"
-            className="inline-flex items-center gap-1.5 rounded-full border border-zinc-200 bg-white px-3 py-1.5 font-medium text-zinc-700 transition hover:border-indigo-500/40 hover:text-indigo-600 dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-300"
+            data-cursor="Back to Top ↑"
+            className="liquid-pill inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 font-medium text-zinc-700 transition hover:text-indigo-600 dark:text-zinc-200"
           >
             <span>Back to top</span>
             <ArrowUp className="h-3.5 w-3.5" />
@@ -70,4 +85,3 @@ export function App() {
 }
 
 export default App;
-
